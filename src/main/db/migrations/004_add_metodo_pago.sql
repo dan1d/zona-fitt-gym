@@ -1,0 +1,4 @@
+-- Add metodo_pago column to membresias for existing databases
+-- that were created before this column was part of the initial schema.
+-- Skipped if column already exists (initial schema includes it).
+-- SQLite has no IF NOT EXISTS for ALTER TABLE, so we check via pragma.

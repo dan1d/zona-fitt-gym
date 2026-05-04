@@ -1,0 +1,20 @@
+appId: com.zonafitt.gym
+productName: Zona Fitt Gym
+directories:
+  buildResources: build
+  output: dist
+files:
+  - out/**/*
+  - "!**/*.map"
+asarUnpack:
+  - "**/*.node"
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  perMachine: true
+  allowToChangeInstallationDirectory: true
+  artifactName: "ZonaFittGym-${version}-Setup.${ext}"
